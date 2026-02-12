@@ -1,0 +1,51 @@
+<!--
+============================================
+backend.csproj - PROJECT FILE
+============================================
+This is like package.json in Node.js.
+It defines:
+  - .NET version
+  - Dependencies (NuGet packages)
+  - Project settings
+-->
+
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- Target .NET 8 -->
+    <TargetFramework>net8.0</TargetFramework>
+    
+    <!-- Enable nullable reference types (helps avoid null errors) -->
+    <Nullable>enable</Nullable>
+    
+    <!-- Auto-import common namespaces -->
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 
+    ============================================
+    DEPENDENCIES (like npm packages)
+    ============================================
+    
+    To add a new package, run in terminal:
+      dotnet add package PackageName
+    
+    Example:
+      dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+    
+    Common packages you might need:
+      - Npgsql.EntityFrameworkCore.PostgreSQL  → PostgreSQL database
+      - Microsoft.EntityFrameworkCore          → ORM (like Prisma/Sequelize)
+      - Swashbuckle.AspNetCore                 → Swagger API docs
+      - Serilog.AspNetCore                     → Better logging
+      - FluentValidation                       → Input validation
+      - BCrypt.Net-Next                        → Password hashing
+      - System.IdentityModel.Tokens.Jwt        → JWT authentication
+    -->
+    
+    <!-- Swagger for API documentation (already included) -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+</Project>
