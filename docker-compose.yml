@@ -10,7 +10,7 @@ services:
       POSTGRES_PASSWORD: apppassword
       POSTGRES_DB: appdb
     ports:
-      - "5432:5432"
+      - "51609:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
@@ -28,7 +28,7 @@ services:
       dockerfile: Dockerfile
     container_name: app-backend
     ports:
-      - "5000:8080"
+      - "51653:8080"
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
       - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=appdb;Username=appuser;Password=apppassword
@@ -45,7 +45,7 @@ services:
       dockerfile: Dockerfile
     container_name: app-frontend
     ports:
-      - "3000:80"
+      - "51654:80"
     depends_on:
       - backend
     networks:
