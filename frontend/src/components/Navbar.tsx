@@ -69,9 +69,11 @@ export default function Navbar() {
               ) : (
                 <>
                   {/* Logged out buttons */}
-                  <button className="bg-transparent border border-[#1f1f1f] text-white px-4 py-2 rounded-md hover:ring-2 hover:ring-[#ffffff] transition-all">
-                    Menu
-                  </button>
+                  <Link href="/">
+                    <button className="bg-transparent border border-[#1f1f1f] text-white px-4 py-2 rounded-md hover:ring-2 hover:ring-[#ffffff] transition-all">
+                      Menu
+                    </button>
+                  </Link>
                   <Link href="/quiz">
                     <button className="bg-transparent border border-[#1f1f1f] text-white px-4 py-2 rounded-md hover:ring-2 hover:ring-[#ffffff] transition-all">
                       Quiz

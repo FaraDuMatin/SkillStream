@@ -1,16 +1,6 @@
 import Image from "next/image";
-import { CircleQuestionMark } from "lucide-react"; 
-
-
-interface Quiz {
-  id: number;
-  name: string;
-  category: string;
-  description: string;
-  type: string;
-  questionNumber: number;
-  image: string;
-}
+import { CircleQuestionMark } from "lucide-react";
+import type { Quiz } from "@/types/database";
 
 interface QuizCardProps {
   quiz: Quiz;
@@ -58,7 +48,7 @@ export default function QuizCard({ quiz }: QuizCardProps) {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="text-sm text-[#00e5ff]">
-              {quiz.questionNumber} questions
+              {quiz.question_number} questions
             </span>
           </div>
 
