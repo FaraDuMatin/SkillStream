@@ -1,7 +1,5 @@
 import QuizList from "@/components/QuizList";
 
-export const dynamic = "force-dynamic";
-
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#030303] font-sans">
