@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "name": "Football Quiz",
+        "category": "Sports",
+        "description": "Test your knowledge of the beautiful game! From World Cup history to legendary players, see how much you really know about football.",
+        "type": "MCQ",
+        "questionNumber": 5,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Singers Quiz",
+        "category": "Music",
+        "description": "Can you match the voice to the artist? Dive into the world of music and prove your expertise on iconic singers across all genres.",
+        "type": "Association",
+        "questionNumber": 10,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Countries Quiz",
+        "category": "Geography",
+        "description": "Explore the world from your screen! Test your knowledge of capitals, flags, landmarks, and fascinating facts about countries worldwide.",
+        "type": "MCQ",
+        "questionNumber": 15,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Space Exploration",
+        "category": "Science",
+        "description": "Journey through the cosmos! From the Apollo missions to modern Mars rovers, discover how much you know about humanity's adventures in space.",
+        "type": "MCQ",
+        "questionNumber": 12,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Movie Classics",
+        "category": "Entertainment",
+        "description": "Lights, camera, action! Test your cinema knowledge with questions about iconic films, legendary directors, and memorable movie moments.",
+        "type": "Association",
+        "questionNumber": 8,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Programming Languages",
+        "category": "Technology",
+        "description": "Hello, World! From Python to Rust, challenge yourself with questions about programming languages, their history, and unique features.",
+        "type": "MCQ",
+        "questionNumber": 10,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Ancient History",
+        "category": "History",
+        "description": "Travel back in time! Explore ancient civilizations, legendary battles, and historical figures that shaped our world.",
+        "type": "MCQ",
+        "questionNumber": 15,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Famous Artworks",
+        "category": "Art",
+        "description": "From the Mona Lisa to Starry Night, test your knowledge of masterpieces and the brilliant artists who created them.",
+        "type": "Association",
+        "questionNumber": 10,
+        "image": "/quiz.jpg"
+    },
+    {
+        "id": 9,
+        "name": "World Cuisines",
+        "category": "Food",
+        "description": "Bon appétit! Explore flavors from around the globe and test your knowledge of traditional dishes, ingredients, and culinary traditions.",
+        "type": "MCQ",
+        "questionNumber": 12,
+        "image": "/quiz.jpg"
+    }
+]

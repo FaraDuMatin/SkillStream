@@ -1,0 +1,10 @@
+name,category,description,type,question_number,image
+Football Quiz,Sports,Test your knowledge of the beautiful game! From World Cup history to legendary players see how much you really know about football.,MCQ,5,/quiz.jpg
+Singers Quiz,Music,Can you match the voice to the artist? Dive into the world of music and prove your expertise on iconic singers across all genres.,Association,10,/quiz.jpg
+Countries Quiz,Geography,Explore the world from your screen! Test your knowledge of capitals flags landmarks and fascinating facts about countries worldwide.,MCQ,15,/quiz.jpg
+Space Exploration,Science,Journey through the cosmos! From the Apollo missions to modern Mars rovers discover how much you know about humanity's adventures in space.,MCQ,12,/quiz.jpg
+Movie Classics,Entertainment,Lights camera action! Test your cinema knowledge with questions about iconic films legendary directors and memorable movie moments.,Association,8,/quiz.jpg
+Programming Languages,Technology,Hello World! From Python to Rust challenge yourself with questions about programming languages their history and unique features.,MCQ,10,/quiz.jpg
+Ancient History,History,Travel back in time! Explore ancient civilizations legendary battles and historical figures that shaped our world.,MCQ,15,/quiz.jpg
+Famous Artworks,Art,From the Mona Lisa to Starry Night test your knowledge of masterpieces and the brilliant artists who created them.,Association,10,/quiz.jpg
+World Cuisines,Food,Bon appétit! Explore flavors from around the globe and test your knowledge of traditional dishes ingredients and culinary traditions.,MCQ,12,/quiz.jpg
